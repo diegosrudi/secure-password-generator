@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas - Dark Mode</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+    <main class="container">
+        <h1 class="title">Generate a <br><span class="highlight">random password</span></h1>
+        <p class="subtitle">Never use an insecure password again.</p>
+        
+        <button id="generate-btn" onclick="generatePassword()">Generate passwords</button>
+        
+        <hr class="divider">
+        
+        <div class="passwords-container">
+            <div class="password-box" id="pass-el-1" onclick="copyPassword(this.textContent)">....</div>
+            <div class="password-box" id="pass-el-2" onclick="copyPassword(this.textContent)">....</div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
